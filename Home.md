@@ -1,5 +1,7 @@
 Presentation: https://docs.google.com/presentation/d/10ANquWAfB-q6HO9WoAbNBf5pTTakljEbibf2XefqqJc/edit#slide=id.p
 
+Excel for timing logs: https://docs.google.com/spreadsheets/d/1wZ2FA-OrMAT2rlqv5vUFAaQhf_hppKzaWY8FQ0mbZjM/edit?usp=sharing
+
 Data Sources - 
 Associated medical terms: https://sparse.tamu.edu/Sybrandt/AGATHA_2015
 
